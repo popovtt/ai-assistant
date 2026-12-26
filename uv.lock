@@ -23,7 +23,7 @@ requires-dist = [
     { name = "google-genai", specifier = "==3.9.0" },
     { name = "pgvector", specifier = "==0.5.1" },
     { name = "psycopg", extras = ["binary"], specifier = "==3.3.10" },
-    { name = "python-dotenv", specifier = ">=1.2.4" },
+    { name = "python-dotenv", specifier = "==1.2.4" },
 ]
 
 [[package]]
